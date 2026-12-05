@@ -1,6 +1,6 @@
 {
   "schema": "mirhollio-infra-health/v1",
-  "generatedAt": "2026-12-05T15:36:47.594Z",
+  "generatedAt": "2026-12-05T22:28:28.245Z",
   "overall": "down",
   "summary": "2 critical Mirhollio checks failed.",
   "monitor": {
@@ -18,7 +18,7 @@
       "status": "down",
       "url": "https://www.mirhollio.com/",
       "message": "Website request failed: HTTP 404 Not Found",
-      "checkedAt": "2026-12-05T15:36:47.593Z"
+      "checkedAt": "2026-12-05T22:28:28.239Z"
     },
     {
       "id": "validator-node",
@@ -26,9 +26,9 @@
       "kind": "critical",
       "status": "ok",
       "url": "https://flare-api.flare.network/ext/bc/P",
-      "message": "P-chain reports the validator connected, 99.98% uptime, 51 delegations.",
-      "checkedAt": "2026-12-05T15:36:41.387Z",
-      "uptimePct": 99.9833,
+      "message": "P-chain reports the validator connected, 99.95% uptime, 51 delegations.",
+      "checkedAt": "2026-12-05T22:28:21.538Z",
+      "uptimePct": 99.9452,
       "delegations": 51
     },
     {
@@ -38,7 +38,7 @@
       "status": "down",
       "url": "https://www.mirhollio.com/data/watch-status.json",
       "message": "Watch status feed failed: HTTP 404 Not Found",
-      "checkedAt": "2026-12-05T15:36:47.594Z"
+      "checkedAt": "2026-12-05T22:28:28.245Z"
     },
     {
       "id": "fse-registry",
@@ -47,7 +47,7 @@
       "status": "ok",
       "url": "https://flare-systems-explorer.flare.network/backend-url/api/v0/entity/0xb5A081dEc72c8C87256b7e14cFAdcbc342bDeac3",
       "message": "External reference feed is reachable.",
-      "checkedAt": "2026-12-05T15:36:40.943Z"
+      "checkedAt": "2026-12-05T22:28:21.440Z"
     },
     {
       "id": "oracle-validators",
@@ -56,7 +56,7 @@
       "status": "ok",
       "url": "https://api.oracle-daemon.com/v1/flare/validators",
       "message": "External reference feed is reachable.",
-      "checkedAt": "2026-12-05T15:36:41.030Z"
+      "checkedAt": "2026-12-05T22:28:21.477Z"
     }
   ]
 }
